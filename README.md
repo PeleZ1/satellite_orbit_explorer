@@ -54,7 +54,7 @@ The notebook checks its own results with assertions:
 
 ### Option B: Local
 ```bash
-git clone https://github.com/<PeleZ1>/satellite-orbit-explorer.git
+git clone https://github.com/PeleZ1/satellite-orbit-explorer.git
 cd satellite-orbit-explorer
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
