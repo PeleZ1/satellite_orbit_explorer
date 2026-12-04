@@ -108,6 +108,4 @@ This is an educational model. Be aware of what it does **not** do:
 - Project structure and input data: Space Career Week 2026, GNSS Academy
 - GMST formula: Meeus, *Astronomical Algorithms*
 
-## License
 
-Add a license of your choice (e.g. MIT) after checking the terms of the course material.
